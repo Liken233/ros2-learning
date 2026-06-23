@@ -74,7 +74,7 @@ ros2 run my_py_pkg subscriber   # 终端 2
 
 ### 4. 运行小乌龟找妈妈实验
 
-需要三个终端：
+需要两个终端：
 
 ```bash
 # 终端 1：启动 turtlesim
